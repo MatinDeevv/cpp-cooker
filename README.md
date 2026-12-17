@@ -1,15 +1,15 @@
 <p align="center">
   <a href="https://github.com/MatinDeevv/cpp-cooker">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Cpp%20Cooker%20—%20C++%20Replay%20Engine&fontSize=55&fontColor=fff&animation=twinkling" width="100%"/>
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=240&section=header&text=Cpp%20Cooker%20—%20C++%20Replay%20Engine&fontSize=60&fontColor=fff&animation=twinkling" width="100%"/>
   </a>
 </p>
 
 <p align="center">
-  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![240732 KB](https://img.shields.io/badge/240732-KB-4A90E2?style=for-the-badge) ![MatinDeevv Portfolio](https://img.shields.io/badge/MatinDeevv-Portfolio-6366f1?style=for-the-badge)
+  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![Size](https://img.shields.io/badge/Size-240732KB-4A90E2?style=for-the-badge) ![MatinDeevv](https://img.shields.io/badge/Owner-MatinDeevv-6366f1?style=for-the-badge)
 </p>
 
 <p align="center">
-  <i>C++ replay/evolution engine. Windows/vcpkg-bound.</i>
+  <i>C++ replay/evolution engine</i>
 </p>
 
 <p align="center">
@@ -18,38 +18,44 @@
 
 <p align="center">
 ![C++](https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge) ![CMake](https://img.shields.io/badge/CMake-2E86AB?style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-2E86AB?style=for-the-badge) ![vcpkg](https://img.shields.io/badge/vcpkg-2E86AB?style=for-the-badge)
+![CMake](https://img.shields.io/badge/CMake-2E86AB?style=for-the-badge) ![PowerShell](https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge)
 </p>
-
 
 ---
 
-## Table of Contents
+## 📖 Table of Contents
 
 - [Overview](#overview)
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Installation](#installation)
-- [Quick Start](#quick-start)
-- [Project Structure](#project-structure)
-- [Project Health](#project-health)
-- [Roadmap](#roadmap)
-- [License](#license)
-
+- [✨ Features](#-features)
+- [🛠️ Tech Stack](#-tech-stack)
+- [🚀 Installation](#-installation)
+- [⚡ Quick Start](#-quick-start)
+- [📁 Project Structure](#-project-structure)
+- [📊 Project Health](#-project-health)
+- [🗺️ Roadmap](#-roadmap)
+- [🤝 Contributing](#-contributing)
+- [📜 License](#-license)
 
 ---
 
 ## 📖 Overview
 
-C++ replay/evolution engine. Windows/vcpkg-bound.
+A capable C++ replay/evolution engine duplicating backtest engines elsewhere.
 
-This repository is part of the MatinDeevv GitHub portfolio. It has been professionally audited and scored as part of a comprehensive 52-repository portfolio review.
+> This repository is part of the **MatinDeevv GitHub Portfolio** and has been professionally audited and scored as part of a comprehensive 52-repository portfolio review.
 
 ---
 
 ## ✨ Features
 
-- C++ replay/evolution engine
-- Windows/vcpkg-bound
+### ✅ C++ replay
+Historical data replay
+
+### ✅ Evolution engine
+Strategy evolution
+
+### ✅ Windows/vcpkg
+Windows build system
 
 ---
 
@@ -65,7 +71,7 @@ This repository is part of the MatinDeevv GitHub portfolio. It has been professi
 
 ### Prerequisites
 
-Ensure you have the appropriate runtime installed for your platform.
+Ensure you have the appropriate runtime and build tools installed for your platform.
 
 ### From Source
 
@@ -153,10 +159,10 @@ All Rights Reserved. Internal use only.
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&height=140&section=footer" width="100%"/>
 </p>
 
 <p align="center">
   <b>Built with ⚡ for the MatinDeevv portfolio</b><br>
-  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a>
+  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a> • <a href="https://github.com/MatinDeevv?tab=repositories&q=&type=private&sort=updated">📊 Portfolio Overview</a>
 </p>
