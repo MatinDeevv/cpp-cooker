@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![Size](https://img.shields.io/badge/Size-240732KB-4A90E2?style=for-the-badge) ![MatinDeevv](https://img.shields.io/badge/Owner-MatinDeevv-6366f1?style=for-the-badge)
+  <img src="https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge" alt="Visibility"> <img src="https://img.shields.io/badge/240732%20KB-4A90E2?style=for-the-badge" alt="Size"> <img src="https://img.shields.io/badge/MatinDeevv-6366f1?style=for-the-badge" alt="Owner">
 </p>
 
 <p align="center">
@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-![cpp](https://img.shields.io/badge/cpp-2E86AB?style=flat-square) ![replay-engine](https://img.shields.io/badge/replay-engine-2E86AB?style=flat-square) ![evolution](https://img.shields.io/badge/evolution-2E86AB?style=flat-square) ![vcpkg](https://img.shields.io/badge/vcpkg-2E86AB?style=flat-square) ![windows](https://img.shields.io/badge/windows-2E86AB?style=flat-square)
+<img src="https://img.shields.io/badge/cpp-2E86AB?style=flat-square" alt="cpp"> <img src="https://img.shields.io/badge/replay-engine-2E86AB?style=flat-square" alt="replay-engine"> <img src="https://img.shields.io/badge/evolution-2E86AB?style=flat-square" alt="evolution"> <img src="https://img.shields.io/badge/vcpkg-2E86AB?style=flat-square" alt="vcpkg"> <img src="https://img.shields.io/badge/windows-2E86AB?style=flat-square" alt="windows">
 </p>
 
 <p align="center">
-![C++](https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge) ![CMake](https://img.shields.io/badge/CMake-2E86AB?style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-2E86AB?style=for-the-badge) ![vcpkg](https://img.shields.io/badge/vcpkg-2E86AB?style=for-the-badge)
-![CMake](https://img.shields.io/badge/CMake-2E86AB?style=for-the-badge) ![PowerShell](https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge" alt="C++"> <img src="https://img.shields.io/badge/CMake-2E86AB?style=for-the-badge" alt="CMake"> <img src="https://img.shields.io/badge/Windows-2E86AB?style=for-the-badge" alt="Windows"> <img src="https://img.shields.io/badge/vcpkg-2E86AB?style=for-the-badge" alt="vcpkg">
+<img src="https://img.shields.io/badge/CMake-2E86AB?style=for-the-badge" alt="CMake"> <img src="https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge" alt="PowerShell"> <img src="https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge" alt="C++">
 </p>
 
 ---
@@ -48,22 +48,24 @@ A capable C++ replay/evolution engine duplicating backtest engines elsewhere.
 
 ## ✨ Features
 
-### ✅ C++ replay
-Historical data replay
 
-### ✅ Evolution engine
-Strategy evolution
+<div class="feature-card">
+  <strong>✅ C++ replay</strong><br>
+  Historical data replay
+</div>
 
-### ✅ Windows/vcpkg
-Windows build system
+<div class="feature-card">
+  <strong>✅ Evolution engine</strong><br>
+  Strategy evolution
+</div>
 
 ---
 
 ## 🛠️ Tech Stack
 
-![C++](https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge) ![CMake](https://img.shields.io/badge/CMake-2E86AB?style=for-the-badge) ![Windows](https://img.shields.io/badge/Windows-2E86AB?style=for-the-badge) ![vcpkg](https://img.shields.io/badge/vcpkg-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge" alt="C++"> <img src="https://img.shields.io/badge/CMake-2E86AB?style=for-the-badge" alt="CMake"> <img src="https://img.shields.io/badge/Windows-2E86AB?style=for-the-badge" alt="Windows"> <img src="https://img.shields.io/badge/vcpkg-2E86AB?style=for-the-badge" alt="vcpkg">
 
-![CMake](https://img.shields.io/badge/CMake-2E86AB?style=for-the-badge) ![PowerShell](https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/CMake-2E86AB?style=for-the-badge" alt="CMake"> <img src="https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge" alt="PowerShell"> <img src="https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge" alt="C++">
 
 ---
 
@@ -164,5 +166,5 @@ All Rights Reserved. Internal use only.
 
 <p align="center">
   <b>Built with ⚡ for the MatinDeevv portfolio</b><br>
-  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a> • <a href="https://github.com/MatinDeevv?tab=repositories&q=&type=private&sort=updated">📊 Portfolio Overview</a>
+  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a>
 </p>
